@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="520" viewBox="0 0 700 520">
+<rect width="700" height="520" rx="30" fill="#dbeafe"/>
+<circle cx="350" cy="180" r="100" fill="#a5b4fc"/>
+<path d="M110 520c15-150 105-220 240-220s225 70 240 220" fill="#4f46e5"/>
+<circle cx="250" cy="190" r="48" fill="#f1c7a5"/><circle cx="450" cy="190" r="48" fill="#e8b995"/>
+<path d="M190 180q60-90 120 0" fill="none" stroke="#172554" stroke-width="20" stroke-linecap="round"/>
+<path d="M390 180q60-90 120 0" fill="none" stroke="#172554" stroke-width="20" stroke-linecap="round"/>
+<text x="350" y="455" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold" fill="white">CAMPUS CONNECT</text>
+</svg>
